@@ -7,8 +7,9 @@ author_profile: false
 classes: wide
 
 header:
-  overlay_image: /assets/images/unsplash-image-1.jpg
-  caption: "Photo credit: [**Unsplash**](https://unsplash.com)"
+  overlay_image: /assets/images/home-image.jpg
+  overlay_filter: rgba(0,0,0,0.4)
+  caption: "Photo credit: [**Unsplash**](https://www.pexels.com/photo/traditional-buildings-and-bridge-with-bicycles-seen-from-the-canal-in-amsterdam-netherlands-16722408/)"
 
 ---
 
