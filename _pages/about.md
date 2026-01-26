@@ -2,6 +2,7 @@
 permalink: /about/
 author_profile: true
 title: About Me
+classes: wide
 ---
 <!-- TODO: Polish it later, for now it is good -->
 Hi, I’m **Kristiyan Michaylov**, currently working as a Junior Software Engineer at IKEA in Amsterdam, the Netherlands.
@@ -18,6 +19,25 @@ I hope this introduction gives you a clear picture of who I am as a person first
 
 ## Interests
 
-## Tech Stack
+## Technologies
+<!-- TODO: Maybe also add which tools you use(VSCode, Notion, etc.) -->
+I have experience in the following things:
+
+<!-- TODO: Add the technologies as SVGs here -->
+<!-- TODO: Divide the Technologies per category -->
+Go, Java, Python, GitHub Actions, SQL, Terraform, Grafana, Kubernetess, Docker, HTML, CSS, React 
 
 ## Hobbies
+<!-- TODO: Try to improve this and make it more visually appealing -->
+- ⚽ **Sports** - Football and volleyball enthusiast  
+- 📚 **Reading** - Technical books, classic fiction, psychology, and economics  
+- 🏛 **Architecture** - Strong appreciation for Art Nouveau  
+- 🎵 **Music** - Strong appreciation for Art Nouveau  
+- 🎬 **Movies** - Enjoying to watching movies and go to the cinema
+
+## Languages
+
+- **Bulgarian** — Native (C2)  
+- **English** — Professional proficiency (C1)  
+- **Dutch** — Intermediate (B1)  
+- **French** — Basic (A2)
