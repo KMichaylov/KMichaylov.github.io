@@ -18,4 +18,10 @@
 <url>
 <loc>http://localhost:4000/_pages/projects/</loc>
 </url>
+<url>
+<loc>http://localhost:4000/_pages/qoutes/</loc>
+</url>
+<url>
+<loc>http://localhost:4000/_pages/shelf/</loc>
+</url>
 </urlset>
