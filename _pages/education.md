@@ -5,13 +5,10 @@ author_profile: false
 title: Education
 ---
 
-# Education
-
 <div class="education-cards">
   {% for edu in site.data.education %}
     <div class="edu-card">
 
-      <!-- Top row: Logo, University/Degree, Period -->
       <div class="edu-top">
         {% if edu.logo %}
           <img src="{{ edu.logo }}" alt="{{ edu.university }} logo" class="edu-logo">
@@ -23,12 +20,23 @@ title: Education
         <p class="edu-period">{{ edu.period }}</p>
       </div>
 
-      <!-- Description -->
       {% if edu.description %}
         <p class="edu-desc">{{ edu.description }}</p>
       {% endif %}
 
-      <!-- Details list -->
+      {% if edu.specialisation %}
+        <p class="edu-spec"><strong>Specialisation:</strong> {{ edu.specialisation }}</p>
+      {% endif %}
+
+      {% if edu.courses %}
+        <h4 class="edu-courses-title">Courses</h4>
+        <ul class="edu-courses">
+          {% for course in edu.courses %}
+            <li>{{ course }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+
       <ul class="edu-details">
         {% if edu.thesis %}
           <li><strong>Thesis:</strong> {{ edu.thesis }}</li>
