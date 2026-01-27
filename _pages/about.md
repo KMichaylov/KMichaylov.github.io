@@ -23,6 +23,10 @@ I hope this introduction gives you a clear picture of who I am as a person first
 <!-- TODO: Maybe also add which tools you use(VSCode, Notion, etc.) -->
 I have experience in the following things:
 
+### Tools
+VSCode, Insomnia
+
+### Technologies
 <!-- TODO: Add the technologies as SVGs here -->
 <!-- TODO: Divide the Technologies per category -->
 Go, Java, Python, GitHub Actions, SQL, Terraform, Grafana, Kubernetess, Docker, HTML, CSS, React 

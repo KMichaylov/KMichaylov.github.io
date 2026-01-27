@@ -1,0 +1,16 @@
+  - logo: /assets/images/twente.png
+    university: University of Twente
+    degree: Bachelor Technical Computer Science
+    description: Studied software engineering, programming languages, and algorithms with hands-on projects.
+    thesis: "Optimizing Web Applications for Performance"
+    design_project: "E-commerce Web Application using Django & React"
+    internship: "Software Engineering Intern at XYZ Company"
+    period: "2020 – 2023"
+
+  - logo: /assets/images/eindhoven.png
+    university: Eindhoven University of Technology
+    degree: Master Computer Science & Engineering
+    description: Focused on software architecture, compilers, and programming language design.
+    thesis: "Advanced Compiler Optimization Techniques"
+    design_project: "Custom Compiler for Toy Programming Language"
+    period: "2023 – 2025"
