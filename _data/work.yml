@@ -1,0 +1,58 @@
+# TODO: For each company, I should be able to list all jobs that I have occupied there!!!
+- company: IKEA
+  role: Software Engineer
+  period: 2022 – Present
+  logo: /assets/images/twente.png
+
+  summary: |
+    Working on internal tools and web platforms used across multiple teams.
+
+  responsibilities:
+    - Designed reusable frontend components
+    - Collaborated closely with designers and product managers
+    - Improved application performance and accessibility
+
+  tech:
+    - JavaScript / TypeScript
+    - React
+    - Node.js
+    - Azure
+
+- company: B
+  role: Software Engineer
+  period: 2022 – Present
+  logo: /assets/images/twente.png
+
+  summary: |
+    Working on internal tools and web platforms used across multiple teams.
+
+  responsibilities:
+    - Designed reusable frontend components
+    - Collaborated closely with designers and product managers
+    - Improved application performance and accessibility
+
+  tech:
+    - JavaScript / TypeScript
+    - React
+    - Node.js
+    - Azure
+
+
+- company: C
+  role: Software Engineer
+  period: 2022 – Present
+  logo: /assets/images/twente.png
+
+  summary: |
+    Working on internal tools and web platforms used across multiple teams.
+
+  responsibilities:
+    - Designed reusable frontend components
+    - Collaborated closely with designers and product managers
+    - Improved application performance and accessibility
+
+  tech:
+    - JavaScript / TypeScript
+    - React
+    - Node.js
+    - Azure

@@ -10,7 +10,7 @@
   <head>
     <meta charset="utf-8">
 
-<!-- begin _includes/seo.html --><title>My Personal Website</title>
+<!-- begin _includes/seo.html --><title>Work Experience - My Personal Website</title>
 <meta name="description" content="An amazing website.">
 
 
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="My Personal Website">
-<meta property="og:title" content="My Personal Website">
+<meta property="og:title" content="Work Experience">
 <meta property="og:url" content="http://localhost:4000/work/">
 
 
@@ -82,7 +82,7 @@
 
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--default" dir="ltr">
     <nav class="skip-links">
   <ul>
     <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
@@ -152,60 +152,198 @@
 
 
     <div class="initial-content">
-      
+      <div class="work-card">
 
-
-
-
-
-<div id="main" role="main">
-  
-
-
-  <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+  <!-- Tabs for companies -->
     
+      <button class="work-tab active" data-tab="job-1">
+        IKEA
+      </button>
     
+      <button class="work-tab " data-tab="job-2">
+        B
+      </button>
     
+      <button class="work-tab " data-tab="job-3">
+        C
+      </button>
     
+  </div>
 
-    <div class="page__inner-wrap">
-      
-        <header>
+<div class="work-tabs-content">
+    
+      <div id="job-1" class="work-panel active">
+
+        <!-- Header -->
+        <div class="work-top">
           
+            <img src="/assets/images/twente.png" class="work-logo" alt="IKEA logo" />
           
 
+          <div class="work-info">
+            <h3 class="work-role">Software Engineer</h3>
+            <p class="work-company">IKEA</p>
+          </div>
 
-        </header>
-      
+          <span class="work-period">2022 – Present</span>
+        </div>
 
-      <section class="page__content" itemprop="text">
+        <!-- Full content -->
         
-        
-
-        
-      </section>
-
-      <footer class="page__meta">
-        
-        
-
-
-        
-
-      </footer>
-
-      
-
-      
-
-    </div>
-
-    
-  </article>
-
-  
-  
+          <div class="work-desc"><p>Working on internal tools and web platforms used across multiple teams.</p>
 </div>
+        
+
+        
+          <ul class="work-points">
+            
+              <li>Designed reusable frontend components</li>
+            
+              <li>Collaborated closely with designers and product managers</li>
+            
+              <li>Improved application performance and accessibility</li>
+            
+          </ul>
+        
+
+        
+          <ul class="tech-list">
+            
+              <li>JavaScript / TypeScript</li>
+            
+              <li>React</li>
+            
+              <li>Node.js</li>
+            
+              <li>Azure</li>
+            
+          </ul>
+        
+
+      </div>
+    
+      <div id="job-2" class="work-panel ">
+
+        <!-- Header -->
+        <div class="work-top">
+          
+            <img src="/assets/images/twente.png" class="work-logo" alt="B logo" />
+          
+
+          <div class="work-info">
+            <h3 class="work-role">Software Engineer</h3>
+            <p class="work-company">B</p>
+          </div>
+
+          <span class="work-period">2022 – Present</span>
+        </div>
+
+        <!-- Full content -->
+        
+          <div class="work-desc"><p>Working on internal tools and web platforms used across multiple teams.</p>
+</div>
+        
+
+        
+          <ul class="work-points">
+            
+              <li>Designed reusable frontend components</li>
+            
+              <li>Collaborated closely with designers and product managers</li>
+            
+              <li>Improved application performance and accessibility</li>
+            
+          </ul>
+        
+
+        
+          <ul class="tech-list">
+            
+              <li>JavaScript / TypeScript</li>
+            
+              <li>React</li>
+            
+              <li>Node.js</li>
+            
+              <li>Azure</li>
+            
+          </ul>
+        
+
+      </div>
+    
+      <div id="job-3" class="work-panel ">
+
+        <!-- Header -->
+        <div class="work-top">
+          
+            <img src="/assets/images/twente.png" class="work-logo" alt="C logo" />
+          
+
+          <div class="work-info">
+            <h3 class="work-role">Software Engineer</h3>
+            <p class="work-company">C</p>
+          </div>
+
+          <span class="work-period">2022 – Present</span>
+        </div>
+
+        <!-- Full content -->
+        
+          <div class="work-desc"><p>Working on internal tools and web platforms used across multiple teams.</p>
+</div>
+        
+
+        
+          <ul class="work-points">
+            
+              <li>Designed reusable frontend components</li>
+            
+              <li>Collaborated closely with designers and product managers</li>
+            
+              <li>Improved application performance and accessibility</li>
+            
+          </ul>
+        
+
+        
+          <ul class="tech-list">
+            
+              <li>JavaScript / TypeScript</li>
+            
+              <li>React</li>
+            
+              <li>Node.js</li>
+            
+              <li>Azure</li>
+            
+          </ul>
+        
+
+      </div>
+    
+  </div>
+
+<p>&lt;/div&gt;</p>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const card = document.querySelector(".work-card");
+  const tabs = card.querySelectorAll(".work-tab");
+  const panels = card.querySelectorAll(".work-panel");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      tabs.forEach(t => t.classList.remove("active"));
+      panels.forEach(p => p.classList.remove("active"));
+
+      tab.classList.add("active");
+      card.querySelector("#" + tab.dataset.tab).classList.add("active");
+    });
+  });
+});
+</script>
+
 
       
     </div>

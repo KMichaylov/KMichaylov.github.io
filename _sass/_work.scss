@@ -1,0 +1,104 @@
+.work-card {
+  background: #fff;
+  border-radius: 0.8rem;
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 2rem auto;
+}
+
+.work-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.work-tab {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.work-tab.active {
+  color: #111827;
+  border-bottom-color: #2563eb;
+}
+
+.work-panel {
+  display: none;
+}
+
+.work-panel.active {
+  display: block;
+}
+
+.work-top {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.work-logo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.work-role {
+  margin: 0;
+  font-weight: 700;
+}
+
+.work-company {
+  margin: 0.2rem 0 0;
+  color: #4b5563;
+}
+
+.work-period {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.work-desc {
+  margin-bottom: 0.8rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.work-points, .tech-list {
+  padding-left: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.work-points li, .tech-list li {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.tech-list li {
+  display: inline-block;
+  background: #f3f4f6;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.4rem;
+  margin-right: 0.4rem;
+}
+
+@media (max-width: 640px) {
+  .work-tabs {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .work-top {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
