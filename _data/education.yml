@@ -1,27 +1,51 @@
-  - logo: /assets/images/twente.png
-    university: University of Twente
-    degree: Bachelor Technical Computer Science
-    description: Studied software engineering, programming languages, and algorithms with hands-on projects.
-    courses:
-      - Data Structures & Algorithms
-      - Software Engineering
-      - Web Programming
-      - Programming Languages
-    thesis: "Optimizing Web Applications for Performance"
-    design_project: "E-commerce Web Application using Django & React"
-    internship: "Software Engineering Intern at XYZ Company"
-    period: "2020 – 2023"
-
   - logo: /assets/images/eindhoven.png
     university: Eindhoven University of Technology
     degree: Master Computer Science & Engineering
-    description: Focused on software architecture, compilers, and programming language design.
+    description: |
+     During my MSc degree, I deepened my existing knowledge and focused on Computer Science topics that particularly interested me.
+     I chose the Architecture & Systems specialisation and used my free electives to concentrate on security-related subjects.
+     You can find more information about the programme at this [link](https://www.tue.nl/en/education/graduate-school/master-computer-science-and-engineering) 🙂.
     specialisation: Architecture & Systems
     courses:
-      - Data Structures & Algorithms
-      - Software Engineering
-      - Web Programming
-      - Programming Languages
-    thesis: "Advanced Compiler Optimization Techniques"
-    design_project: "Custom Compiler for Toy Programming Language"
-    period: "2023 – 2025"
+      - Architecture of Distributed Systems
+      - Language Virtual Machines Design and Implementation
+      - Software Evolution
+      - Internet of Things
+      - Qunatative Evaluation of Cyber Physical Systems
+      - Big Data Management
+      - Engineering Data Systems
+      - Foundations of Process Mining
+      - Advanced Algorithms
+      - Project Management
+      - Physical Aspects of Digital Security
+      - Software Security
+      - Cyberattacks Crime and Defenses
+      - Data Protection
+    thesis: "Tracing Evolutionary Changes of APIs"
+    period: "Sep 2023 – Jul 2025"
+  
+  - logo: /assets/images/twente.png
+    university: University of Twente
+    degree: Bachelor Technical Computer Science
+    description: |
+      During my BSc degree, I gained a strong foundation in computer science,
+      which helped me develop my problem-solving, logical thinking, and collaboration skills.
+      Thanks to the university’s practical approach, theoretical concepts were consistently
+      reinforced through hands-on projects and applied coursework.
+      You can find more details about the programme
+      [here](https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/).
+      You might find it interesting 🙂
+    courses:
+    - Software Development
+    - Networking Systems 
+    - Databases and Web Development
+    - Operating Systems
+    - Computer Architecture
+    - Human‑Computer Interaction
+    - Data Structures and Algorithms
+    - Business Innovation through IT Project Management
+    - Web Science and Game Theory
+    thesis: "Optimizing Web Applications for Performance"
+    design_project: "Conference Support System for ETAPS (European Joint Conferences on Theory and Practice of Software)"
+    internship: "Propeld"
+    period: "Sep 2020 – Jul 2023"

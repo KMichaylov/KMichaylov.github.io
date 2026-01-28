@@ -21,7 +21,7 @@ title: Education
       </div>
 
       {% if edu.description %}
-        <p class="edu-desc">{{ edu.description }}</p>
+        <p class="edu-desc">{{ edu.description | markdownify}}</p>
       {% endif %}
 
       {% if edu.specialisation %}
@@ -39,10 +39,10 @@ title: Education
 
       <ul class="edu-details">
         {% if edu.thesis %}
-          <li><strong>Thesis:</strong> {{ edu.thesis }}</li>
+          <li><strong>Research Project:</strong> {{ edu.thesis }}</li>
         {% endif %}
         {% if edu.design_project %}
-          <li><strong>Project:</strong> {{ edu.design_project }}</li>
+          <li><strong>Design Project:</strong> {{ edu.design_project }}</li>
         {% endif %}
         {% if edu.internship %}
           <li><strong>Internship:</strong> {{ edu.internship }}</li>
