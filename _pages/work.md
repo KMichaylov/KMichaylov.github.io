@@ -2,57 +2,71 @@
 layout: default
 permalink: /work/
 author_profile: false
-title: Work Experience
+title: Experience
 ---
 
 <div class="work-card">
 
-  <!-- Tabs for companies -->
+  <div class="work-tabs">
     {% for work in site.data.work %}
-      <button class="work-tab {% if forloop.first %}active{% endif %}" data-tab="job-{{ forloop.index }}">
+      <button
+        class="work-tab {% if forloop.first %}active{% endif %}"
+        data-tab="job-{{ forloop.index }}">
         {{ work.company }}
       </button>
     {% endfor %}
   </div>
 
-  <div class="work-tabs-content">
+  <div >
     {% for work in site.data.work %}
-      <div id="job-{{ forloop.index }}" class="work-panel {% if forloop.first %}active{% endif %}">
+      <div
+        id="job-{{ forloop.index }}"
+        class="work-panel {% if forloop.first %}active{% endif %}">
 
-        <!-- Header -->
         <div class="work-top">
           {% if work.logo %}
             <img src="{{ work.logo }}" class="work-logo" alt="{{ work.company }} logo">
           {% endif %}
 
           <div class="work-info">
-            <h3 class="work-role">{{ work.role }}</h3>
-            <p class="work-company">{{ work.company }}</p>
+            <h3 class="work-company">{{ work.company }}</h3>
           </div>
-
-          <span class="work-period">{{ work.period }}</span>
         </div>
 
-        <!-- Full content -->
-        {% if work.summary %}
-          <div class="work-desc">{{ work.summary | markdownify }}</div>
-        {% endif %}
+        {% for role in work.roles %}
+          <div class="work-role-block {% unless forloop.last %}with-divider{% endunless %}">
+          <div class="work-role-header">
+            <div class="work-role-meta">
+              <h4 class="work-role">{{ role.title }}</h4>
+                <span class="work-location">{{ role.location }}</span>
+            </div>
+            <span class="work-period">{{ role.period }}</span>
+          </div>
 
-        {% if work.responsibilities %}
-          <ul class="work-points">
-            {% for item in work.responsibilities %}
-              <li>{{ item }}</li>
-            {% endfor %}
-          </ul>
-        {% endif %}
+            {% if role.summary %}
+              <div class="work-desc">
+                {{ role.summary | markdownify }}
+              </div>
+            {% endif %}
 
-        {% if work.tech %}
-          <ul class="tech-list">
-            {% for tech in work.tech %}
-              <li>{{ tech }}</li>
-            {% endfor %}
-          </ul>
-        {% endif %}
+            {% if role.responsibilities %}
+              <ul class="work-points">
+                {% for item in role.responsibilities %}
+                  <li>{{ item }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+
+            {% if role.tech %}
+              <ul class="tech-list">
+                {% for tech in role.tech %}
+                  <li>{{ tech }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+
+          </div>
+        {% endfor %}
 
       </div>
     {% endfor %}
