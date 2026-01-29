@@ -2,7 +2,7 @@
 main:
   - title: "About"
     url:  /about/
-  - title: "Work Experience"
+  - title: "Experience"
     url: /work/
   - title: "Education"
     url: /education/

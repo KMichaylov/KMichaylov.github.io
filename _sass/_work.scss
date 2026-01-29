@@ -52,8 +52,8 @@
 }
 
 .work-logo {
-  width: 56px;
-  height: 56px;
+  width: 150px;
+  height: 80px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -65,9 +65,10 @@
 
 .work-company {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.5rem;
   font-weight: 700;
   color: #111827;
+  margin-left: 1rem;
 }
 
 .work-role-block {

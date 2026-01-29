@@ -29,7 +29,7 @@ title: Experience
           {% endif %}
 
           <div class="work-info">
-            <h3 class="work-company">{{ work.company }}</h3>
+            <h1 class="work-company">{{ work.company }}</h1>
           </div>
         </div>
 

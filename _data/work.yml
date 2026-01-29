@@ -1,9 +1,8 @@
-# TODO: For each company, I should be able to list all jobs that I have occupied there!!!
-- company: IKEA
-  logo: /assets/images/twente.png
+- company: IKEA | INGKA Digital
+  logo: /assets/images/ikea.png
 
   roles:
-    - title: Software Engineer
+    - title: Junior Software Engineer
       location: Amsterdam, the Netherlands
       period: Jan 2026 – Present
       summary: |
@@ -60,6 +59,7 @@
 
 
 - company: Propeld
+  logo: /assets/images/propeld.jpeg
   roles: 
     - title: Intern
       location: Enschede, the Netherlands
