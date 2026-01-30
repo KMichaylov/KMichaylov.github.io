@@ -10,7 +10,7 @@
   <head>
     <meta charset="utf-8">
 
-<!-- begin _includes/seo.html --><title>My Personal Website</title>
+<!-- begin _includes/seo.html --><title>Projects - My Personal Website</title>
 <meta name="description" content="An amazing website.">
 
 
@@ -21,8 +21,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="My Personal Website">
-<meta property="og:title" content="My Personal Website">
-<meta property="og:url" content="http://localhost:4000/_pages/projects/">
+<meta property="og:title" content="Projects">
+<meta property="og:url" content="http://localhost:4000/projects/">
 
 
   <meta property="og:description" content="An amazing website.">
@@ -42,7 +42,7 @@
   
 
 
-<link rel="canonical" href="http://localhost:4000/_pages/projects/">
+<link rel="canonical" href="http://localhost:4000/projects/">
 
 
 
@@ -82,7 +82,7 @@
 
   </head>
 
-  <body class="layout--single" dir="ltr">
+  <body class="layout--default" dir="ltr">
     <nav class="skip-links">
   <ul>
     <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
@@ -140,6 +140,11 @@
               >Resume</a>
             </li></ul>
         
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
         <button class="greedy-nav__toggle hidden" type="button">
           <span class="visually-hidden">Toggle menu</span>
           <div class="navicon"></div>
@@ -152,64 +157,86 @@
 
 
     <div class="initial-content">
-      
+      <div class="projects-grid">
 
-
-
-
-
-<div id="main" role="main">
   
+    <div class="project-card">
 
-
-  <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
-    
-    
-    
-    
-
-    <div class="page__inner-wrap">
       
-        <header>
+        <img class="project-image" src="/assets/images/projects/portfolio.png" alt="Personal Portfolio Website" />
+      
+
+      <h3 class="project-title">
+        <a href="/projects/example-site/">
+          Personal Portfolio Website
+        </a>
+      </h3>
+
+      
+        <p class="project-excerpt">
+          My personal website built with Jekyll and Minimal Mistakes.
+        </p>
+      
+
+      
+        <div class="project-tags">
           
+            <span class="project-tag">Jekyll</span>
           
-
-
-        </header>
+            <span class="project-tag">Web</span>
+          
+            <span class="project-tag">Personal</span>
+          
+            <span class="project-tag">JJ</span>
+          
+            <span class="project-tag">DSSDAD</span>
+          
+            <span class="project-tag">SDWW</span>
+          
+        </div>
       
 
-      <section class="page__content" itemprop="text">
-        
-        
+      <div class="project-links">
 
         
-      </section>
-
-      <footer class="page__meta">
-        
-        
-
-
+          <a class="project-btn" href="https://example.com/article" target="_blank">
+            Article
+          </a>
         
 
-      </footer>
+        
+          <a class="project-btn" href="https://example.com/demo" target="_blank">
+            Demo
+          </a>
+        
 
-      
+        
+          <a class="project-btn" href="https://github.com/you/repo" target="_blank">
+            Source
+          </a>
+        
 
-      
+      </div>
 
     </div>
-
-    
-  </article>
-
   
-  
+
 </div>
 
       
     </div>
 
+    
+      <div class="search-content">
+        <div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
     
 
     <div id="footer" class="page__footer">
@@ -262,6 +289,10 @@
 
 
 
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
 
 
 
