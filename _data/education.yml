@@ -1,4 +1,5 @@
-  - logo: /assets/images/eindhoven.png
+  - logo: /assets/images/eindhoven.png\
+    shortDegree: Master
     university: Eindhoven University of Technology
     degree: Master Computer Science & Engineering
     description: |
@@ -25,6 +26,7 @@
     period: "Sep 2023 – Jul 2025"
   
   - logo: /assets/images/twente.png
+    shortDegree: Bachelor
     university: University of Twente
     degree: Bachelor Technical Computer Science
     description: |
