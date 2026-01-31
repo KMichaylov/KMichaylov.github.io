@@ -1,0 +1,34 @@
+- category: Languages
+  items:
+    - name: Go
+      icon:  /assets/images/tech/go.svg
+    - name: Java
+      icon: /assets/images/tech/java.svg
+    - name: Python
+      icon: /assets/images/tech/python.svg
+    - name: SQL
+      icon: /assets/images/tech/sql.svg
+
+- category: Frontend
+  items:
+    - name: HTML
+      icon: /assets/images/tech/html.svg
+    - name: CSS
+      icon: /assets/images/tech/css.svg
+    - name: React
+      icon: /assets/images/tech/react.svg
+
+- category: DevOps & Cloud
+  items:
+    - name: GCP
+      icon: /assets/images/tech/gcp.svg
+    - name: Docker
+      icon: /assets/images/tech/docker.svg
+    - name: Kubernetes
+      icon: /assets/images/tech/kubernetes.svg
+    - name: Terraform
+      icon: /assets/images/tech/terraform.svg
+    - name: GitHub Actions
+      icon: /assets/images/tech/github-actions.svg
+    - name: Grafana
+      icon: /assets/images/tech/grafana.svg

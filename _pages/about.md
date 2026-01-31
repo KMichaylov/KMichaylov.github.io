@@ -25,17 +25,25 @@ I hope this introduction gives you a clear picture of who I am as a person first
 
 ## Interests
 
-## Technologies
-<!-- TODO: Maybe also add which tools you use(VSCode, Notion, etc.) -->
-I have experience in the following things:
-
-### Tools
-VSCode, Insomnia
-
 ### Technologies
+Here are few technologies with which I have worked with.
 <!-- TODO: Add the technologies as SVGs here -->
 <!-- TODO: Divide the Technologies per category -->
-Go, Java, Python, GitHub Actions, SQL, Terraform, Grafana, Kubernetess, Docker, HTML, CSS, React 
+{% for group in site.data.technologies %}
+#### {{ group.category }}
+
+<div class="tech-grid">
+  {% for tech in group.items %}
+    <div class="tech-card">
+      <div class="tech-icon">
+        <img src="{{ tech.icon }}" alt="{{ tech.name }} logo" loading="lazy">
+      </div>
+      <span class="tech-name">{{ tech.name }}</span>
+    </div>
+  {% endfor %}
+</div>
+{% endfor %}
+
 
 ## Hobbies
 <!-- TODO: Try to improve this and make it more visually appealing -->
