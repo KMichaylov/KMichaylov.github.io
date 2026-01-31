@@ -1,7 +1,7 @@
 ---
 layout: splash
 permalink: /
-title: "Kristiyan Michaylov — Exploring Ideas, Tech & Life"
+title: "Kristiyan Michaylov - Exploring Ideas, Tech & More"
 sidebar: false
 author_profile: false
 classes: wide
@@ -13,21 +13,22 @@ header:
 
 ---
 
-## Where ideas meet curiosity
+## 👋 Hello there, I am Kristiyan
 
-Hey there! I’m **Kristiyan Michaylov** — thinker, creator, and lifelong learner.  
-This space is where I share my world through ideas, projects, and reflections — all written in a clear, human voice.
+{: .text-justify}
+Tech enthusiast and lifelong learner. Welcome to my personal corner of the internet! Here, you can learn more about me, my interests, and the things I’m passionate about.
 
-Here’s what you’ll find here:
+Here’s what you’ll find on my personal webpage:
 
-- **About me** — who I am, what I enjoy, and what drives me  
-- **Original thoughts** — reflections on technology, life, and creativity  
-- **Projects I’m proud of** — experiments, tools, and things I’m building  
-- **Stories from the path** — lessons learned worth remembering
+- **About me** - who I am, what I enjoy, and what drives me
 
-Everything here is written to be honest, accessible, and thought‑provoking — just like a real conversation.
+- **My thoughts** - opinions on technology, books, and more, shared through blog posts
+
+- **Personal & academic projects** - projects I have built over the years
+
+I hope you’ll find things on my personal webpage that would bring value to you.
 
 ## 📬 Stay in touch
 
-I post occasionally, but with intention — only when there’s something worth sharing.  
-You can explore my links on the [about page](/about/) or connect with me there too.
+I don't plan to be a LinkedIn guru (maybe not yet😉),  so I will just post occasionally. Only when there’s something worth sharing.  
+You can explore my social links on the [About page](/about/) or on the footer of this page. Take care!
