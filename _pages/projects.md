@@ -4,6 +4,7 @@ permalink: /projects/
 title: Projects
 author_profile: false
 ---
+<!-- TODO: For the beginning, add your design project and the thesises you created and also your personal project -->
 
 <div class="projects-grid">
 

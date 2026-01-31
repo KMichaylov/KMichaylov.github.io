@@ -21,16 +21,32 @@ Despite this technical background, my life does not revolve solely around techno
 {: style="text-align: justify" }
 I hope this introduction gives you a clear picture of who I am as a person first and foremost.
 
-## Principles
+## Personal Mottos
 
-## Interests
+Having some personal mottos or guiding principles in life is crucial. Here are a few that are especially important to me:
 
-### Technologies
-Here are few technologies with which I have worked with.
-<!-- TODO: Add the technologies as SVGs here -->
-<!-- TODO: Divide the Technologies per category -->
+1. Trust the process.
+
+2. Do your best and expect that eventually good things will follow.
+
+3. Commit to lifelong learning.
+
+## Quotes
+
+Here are some quotes that I really like:
+
+> He who has a why to live for can bear almost any how. – Nietzsche
+
+> To live is to suffer; to survive is to find meaning in the suffering. – Nietzsche
+
+> Be yourself; everyone else is already taken. ― Oscar Wilde
+
+## Technologies
+
+Below you can find the technologies I have predominantly worked with.
 {% for group in site.data.technologies %}
-#### {{ group.category }}
+
+### {{ group.category }}
 
 <div class="tech-grid">
   {% for tech in group.items %}
@@ -44,13 +60,12 @@ Here are few technologies with which I have worked with.
 </div>
 {% endfor %}
 
-
 ## Hobbies
-<!-- TODO: Try to improve this and make it more visually appealing -->
+
 - ⚽ **Sports** - Football and volleyball enthusiast  
 - 📚 **Reading** - Technical books, classic fiction, psychology, and economics  
 - 🏛 **Architecture** - Strong appreciation for Art Nouveau  
-- 🎵 **Music** - Strong appreciation for Art Nouveau  
+- 🎵 **Music** - I enjoy a wide range of genres, including rock, pop, also classical music
 - 🎬 **Movies** - Enjoying to watching movies and go to the cinema
 
 ## Languages
@@ -58,4 +73,4 @@ Here are few technologies with which I have worked with.
 - **Bulgarian** - Native (C2)  
 - **English** - Professional proficiency (C1)  
 - **Dutch** - Intermediate (B1)  
-- **French** - Basic (A2)
+- **French** - Pre-Intermediate (A2)
