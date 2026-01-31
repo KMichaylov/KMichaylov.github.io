@@ -26,10 +26,9 @@ I hope this introduction gives you a clear picture of who I am as a person first
 Having some personal mottos or guiding principles in life is crucial. Here are a few that are especially important to me:
 
 1. Trust the process.
-
 2. Do your best and expect that eventually good things will follow.
-
 3. Commit to lifelong learning.
+4. Focus on what is under yor control and adapt for the rest.
 
 ## Technologies
 
