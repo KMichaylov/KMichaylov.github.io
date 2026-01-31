@@ -31,16 +31,6 @@ Having some personal mottos or guiding principles in life is crucial. Here are a
 
 3. Commit to lifelong learning.
 
-## Quotes
-
-Here are some quotes that I really like:
-
-> He who has a why to live for can bear almost any how. – Nietzsche
-
-> To live is to suffer; to survive is to find meaning in the suffering. – Nietzsche
-
-> Be yourself; everyone else is already taken. ― Oscar Wilde
-
 ## Technologies
 
 Below you can find the technologies I have predominantly worked with.
