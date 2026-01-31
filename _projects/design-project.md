@@ -2,7 +2,7 @@
 layout: single
 title: "Conference Support System for ETAPS"
 excerpt: "Design project serving as the practical component for graduating my BSc."
-teaser: /assets/images/projects/poster-design.png
+teaser: /assets/images/projects/thumbnail-bsc-design.png
 tags: [HTML, CSS, React, MongoDB, Python, FastAPI, Figma]
 article: https://bachelorshowcase-eemcs.apps.utwente.nl/view/GmKdBbLI/
 date: 2026-02-01
