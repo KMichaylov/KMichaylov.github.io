@@ -1,7 +1,7 @@
 ---
 layout: splash
 permalink: /
-title: "Kristiyan Michaylov - Exploring Ideas, Tech & More"
+title: "Kristiyan Michaylov - Exploring Life, Tech & More"
 sidebar: false
 author_profile: false
 classes: wide
