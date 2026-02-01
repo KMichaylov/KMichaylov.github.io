@@ -10,4 +10,10 @@ var store = [{
         "tags": ["LaTeX","Security","Steganography","Steganalysis"],
         "url": "/projects/research-bachelor/",
         "teaser": null
+      },{
+        "title": "Tracing Evolutionary Changes of APIs",
+        "excerpt":"Overview Wrote a thesis on Tracing Evolutionary Changes of APIs as part of my graduation. I implemented machine learning techniques to categorize release log messages and applied empirical methods to analyze the functionality and architecture of software codebases. Abstract In modern software development, APIs are essential tools that enable developers...","categories": [],
+        "tags": ["LaTeX","Machine Learning","APIs","NLP"],
+        "url": "/projects/research-master/",
+        "teaser": null
       }]

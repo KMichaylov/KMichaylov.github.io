@@ -4,7 +4,7 @@ title: "Exploring the Use of Steganography and Steganalysis in Forensic Investig
 excerpt: "Research project serving as theoretical practical component for graduating my BSc."
 teaser: /assets/images/projects/thumbnail-bsc-research.png
 tags: [LaTeX, Security, Steganography, Steganalysis]
-article: https://bachelorshowcase-eemcs.apps.utwente.nl/view/GmKdBbLI/
+article: https://doi.org/10.1080/23742917.2024.2304441
 date: 2026-02-01
 toc: true
 ---
