@@ -1,0 +1,157 @@
+.edu-card {
+  background: #fff;
+  border-radius: 0.8rem;
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease-in-out;
+  margin: 2rem auto;
+  max-width: 900px;
+}
+
+.edu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.edu-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.edu-tab {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.edu-tab:hover {
+  color: #111827;
+}
+
+.edu-tab.active {
+  color: #111827;
+  border-bottom-color: #2563eb;
+}
+
+.edu-panel {
+  display: none;
+}
+
+.edu-panel.active {
+  display: block;
+}
+
+.edu-top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.edu-logo {
+  width: 150px;
+  height: 100px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.edu-info {
+  flex-grow: 1;
+}
+
+.edu-degree {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.edu-institution {
+  margin: 0.2rem 0 0 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.edu-period {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.edu-desc {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 0.8rem;
+  text-align: justify;
+}
+
+.edu-spec {
+  font-size: 0.95rem;
+  color: #4b5563;
+  font-weight: bold;
+  margin-bottom: 0.6rem;
+}
+
+.edu-section-title {
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.edu-list {
+  list-style: none;
+  // padding-left: 1.5rem; 
+  margin-bottom: 0.8rem;
+}
+
+.edu-list li {
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 0.4rem;
+}
+
+.edu-courses-title {
+  margin-top: 0.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.edu-courses,
+.edu-details {
+  padding-left: 1.5rem;
+  margin: 0 0 0.8rem 0;
+}
+
+.edu-courses li,
+.edu-details li {
+  margin-bottom: 0.4rem;
+}
+
+@media (max-width: 640px) {
+  .edu-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .edu-logo {
+    width: 120px;
+    height: 80px;
+  }
+
+  .edu-period {
+    margin-left: 0;
+  }
+}

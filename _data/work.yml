@@ -1,0 +1,77 @@
+- company: IKEA | INGKA Digital
+  logo: /assets/images/ikea.png
+
+  roles:
+    - title: Junior Software Engineer
+      location: Amsterdam, the Netherlands
+      period: Jan 2026 – Present
+      summary: |
+        As a Junior Software Engineer in IKEA’s newly established Data Orchestration team,
+        I contribute to building the foundation for data standardization and orchestration
+        within the Order Promise and Allocation subdomain.
+        I work on designing and implementing infrastructure and
+        solutions from scratch, helping create a robust, scalable, and efficient environment for our data-driven products.
+        My key responsibilities include:
+
+      responsibilities:
+        - Designing, developing, and maintaining cloud environments and infrastructure for a new team.
+        - Building software solutions focused on speed, efficiency, and consistency to enhance data orchestration.
+        - Collaborating with cross-functional teams to deliver seamless and high-quality experiences for our customers.
+        - Upholding best practices in software development, including clean code, automated testing, and continuous integration & continuous delivery (CI/CD).
+
+      tech:
+        - Go
+        - Python
+        - PostgreSQL
+        - Terraform
+        - GCP
+        - Grafana
+        - Kubernetes
+        - Docker
+
+
+    - title: Junior Software Engineer
+      location: Amsterdam, the Netherlands
+      period: Sep 2025 – Jan 2026
+      summary: |
+        Working as a Junior Software Engineer in the SRE & Core Services team
+        at IKEA within the Order Promise and Allocation subdomain.
+        I contribute to building scalable and resilient solutions that ensure customers receive the best possible delivery experience.
+        My responsibilities include:
+
+      responsibilities:
+        - Designing, building, and maintaining our cloud environments.
+        - Prototyping and experimenting with new ideas to drive innovation and customer value.
+        - Collaborating within agile, cross-functional teams. 
+        - Adhering to high standards, focusing on clean code, automated testing, and continuous integration/continuous delivery.
+
+      tech:
+        - Go
+        - Python
+        - PostgreSQL
+        - Terraform
+        - GCP
+        - Grafana
+        - Kubernetes
+        - Docker
+        
+        
+
+
+- company: Propeld
+  logo: /assets/images/propeld.jpeg
+  roles: 
+    - title: Intern
+      location: Enschede, the Netherlands
+      period: Sep 2022 – Nov 2022
+      summary: |
+        Worked on the front-end part of the management page of Unbored which is an application recommending activities that can be performed near your location.
+        My main responsibilities included the creation and adaptation of Angular components which would be used in the redesign of the management page. Throughout the two-and-a-half month period, I managed to learn the fundamentals of Angular and achieve satisfactory results on the redesigning task.
+      responsibilities:
+        - Designed reusable frontend components
+        - Redesign of the management page
+      tech:
+        - HTML
+        - CSS
+        - Figma
+        - Angular

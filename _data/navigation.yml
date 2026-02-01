@@ -1,0 +1,18 @@
+# main links
+main:
+  - title: "About"
+    url:  /about/
+  - title: "Experience"
+    url: /work/
+  - title: "Education"
+    url: /education/
+  - title: "Projects"
+    url: /projects/
+  - title: "Blog"
+    url: /blog/
+  - title: "Shelf"
+    url: /shelf/
+  - title: "Resume"
+    url: /resume/
+  - title: "Quotes"
+    url: /quotes/

@@ -1,0 +1,53 @@
+  - logo: /assets/images/eindhoven.png\
+    shortDegree: Master
+    university: Eindhoven University of Technology
+    degree: Master Computer Science & Engineering
+    description: |
+     During my MSc degree, I deepened my existing knowledge and focused on Computer Science topics that particularly interested me.
+     I chose the Architecture & Systems specialisation and used my free electives to concentrate on security-related subjects.
+     You can find more information about the programme at this [link](https://www.tue.nl/en/education/graduate-school/master-computer-science-and-engineering) 🙂.
+    specialisation: Architecture & Systems
+    courses:
+      - Architecture of Distributed Systems
+      - Language Virtual Machines Design and Implementation
+      - Software Evolution
+      - Internet of Things
+      - Qunatative Evaluation of Cyber Physical Systems
+      - Big Data Management
+      - Engineering Data Systems
+      - Foundations of Process Mining
+      - Advanced Algorithms
+      - Project Management
+      - Physical Aspects of Digital Security
+      - Software Security
+      - Cyberattacks Crime and Defenses
+      - Data Protection
+    thesis: "Tracing Evolutionary Changes of APIs"
+    period: "Sep 2023 – Jul 2025"
+  
+  - logo: /assets/images/twente.png
+    shortDegree: Bachelor
+    university: University of Twente
+    degree: Bachelor Technical Computer Science
+    description: |
+      During my BSc degree, I gained a strong foundation in computer science,
+      which helped me develop my problem-solving, logical thinking, and collaboration skills.
+      Thanks to the university’s practical approach, theoretical concepts were consistently
+      reinforced through hands-on projects and applied coursework.
+      You can find more details about the programme
+      [here](https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/).
+      You might find it interesting 🙂
+    courses:
+    - Software Development
+    - Networking Systems 
+    - Databases and Web Development
+    - Operating Systems
+    - Computer Architecture
+    - Human‑Computer Interaction
+    - Data Structures and Algorithms
+    - Business Innovation through IT Project Management
+    - Web Science and Game Theory
+    thesis: "Optimizing Web Applications for Performance"
+    design_project: "Conference Support System for ETAPS (European Joint Conferences on Theory and Practice of Software)"
+    internship: "Propeld"
+    period: "Sep 2020 – Jul 2023"

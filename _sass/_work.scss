@@ -1,0 +1,167 @@
+.work-card {
+  background: #fff;
+  border-radius: 0.8rem;
+  border: 1px solid #e5e7eb;
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 2rem auto;
+}
+
+.work-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.work-tab {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.work-tab:hover {
+  color: #111827;
+}
+
+.work-tab.active {
+  color: #111827;
+  border-bottom-color: #2563eb;
+}
+
+.work-panel {
+  display: none;
+}
+
+.work-panel.active {
+  display: inline-block;
+}
+
+.work-top {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.work-logo {
+  width: 150px;
+  height: 80px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.work-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.work-company {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-left: 1rem;
+}
+
+.work-role-block {
+  padding-top: 1rem;
+}
+
+.work-role-block.with-divider {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.work-role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.work-role {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.work-role-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.work-location {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.work-period {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.work-desc {
+  margin-bottom: 0.6rem;
+  color: #374151;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  text-align: justify;
+}
+
+.work-points {
+  padding-left: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.work-points li {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.tech-list {
+  padding-left: 0;
+  margin: 0;
+}
+
+.tech-list li {
+  display: inline-block;
+  background: #f3f4f6;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.4rem;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+  color: #374151;
+}
+
+@media (max-width: 640px) {
+  .work-top {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .work-role-header {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .work-period {
+    font-size: 0.8rem;
+  }
+}
