@@ -30,5 +30,4 @@ I hope you’ll find things on my personal webpage that would bring value to you
 
 ## 📬 Stay in touch
 
-I don't plan to be a LinkedIn guru (maybe not yet😉),  so I will just post occasionally. Only when there’s something worth sharing.  
-You can explore my social links on the [About page](/about/) or on the footer of this page. Take care!
+I don't plan to be a LinkedIn guru, so I will just post occasionally. Only when there’s something worth sharing. You can explore my social links on the [About page](/about/) or on the footer of this page. Take care!

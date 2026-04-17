@@ -118,9 +118,6 @@ author:
   bio              : "Junior Software Engineer @ IKEA"
   location         : "Amsterdam, the Netherlands"
   links:
-    - label: "Email"
-      icon: "fas fa-envelope"
-      url: "mailto:kristiyan.michaylov@outlook.com"
     - label: "LinkedIn"
       icon: "fa-brands fa-linkedin"
       url: "https://www.linkedin.com/in/kristiyan-michaylov/"

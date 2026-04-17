@@ -6,6 +6,8 @@
       icon: /assets/images/tech/java.svg
     - name: Python
       icon: /assets/images/tech/python.svg
+    - name: JavaScript
+      icon: /assets/images/tech/js.svg
     - name: SQL
       icon: /assets/images/tech/sql.svg
 
@@ -30,5 +32,5 @@
       icon: /assets/images/tech/terraform.svg
     - name: GitHub Actions
       icon: /assets/images/tech/github-actions.svg
-    - name: Grafana
+    - name: LGTM Stack
       icon: /assets/images/tech/grafana.svg
