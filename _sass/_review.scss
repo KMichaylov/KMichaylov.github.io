@@ -1,0 +1,84 @@
+figure {
+  float: none;
+  width: 250px;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+figure > img {
+  display: block;
+  margin-right: 0;
+  margin-left: 0;
+  padding: 0;
+}
+
+figure figcaption {
+  display: block;
+  text-align: center;
+}
+
+/* ===============================
+   Responsive styles
+================================ */
+@media screen and (min-width: 600px) {
+
+  .empty-review {
+    float: left;
+    padding: 0 20px 0 0;
+  }
+
+  figure {
+    float: right;
+    display: table;
+    border: 0;
+    margin: 2px 0 0 0;
+    padding: 0 0 0 20px;
+  }
+
+  figure > img {
+    width: 300px;
+    display: block;
+    margin: 0;
+    padding: 10px;
+  }
+
+  figure figcaption {
+    display: table-caption; /* FIXED */
+    caption-side: bottom;
+    text-align: center;
+  }
+
+  .mobile-break {
+    display: none;
+  }
+}
+
+/* ===============================
+   Blockquote
+================================ */
+blockquote {
+  position: relative;
+  margin: 0; /* FIXED typo */
+  display: block; /* table is unnecessary */
+}
+
+/* Optional decorative quotes */
+blockquote::before,
+blockquote::after {
+  position: absolute;
+  font-size: 2rem;
+  color: #ccc;
+}
+
+blockquote::before {
+  content: "“";
+  top: 0;
+  left: 0;
+}
+
+blockquote::after {
+  content: "”";
+  bottom: 0;
+  right: 0;
+}
