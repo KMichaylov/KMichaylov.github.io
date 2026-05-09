@@ -1,4 +1,34 @@
 var store = [{
+        "title": "Refactoring: Improving the Design of Existing Code",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2024-Refactoring/",
+        "teaser": null
+      },{
+        "title": "Database Internals: A deep-dive into how distributed data systems work",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Database-Internals/",
+        "teaser": null
+      },{
+        "title": "Designing Data-Intensive Applications",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2025-Data-Intesive/",
+        "teaser": null
+      },{
+        "title": "Fundamentals of Software Engineering: From Coder to Engineer",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Fundamentals-SE/",
+        "teaser": null
+      },{
+        "title": "Building Microservices: Designing Fine-Grained Systems",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Microservices/",
+        "teaser": null
+      },{
         "title": "Conference Support System for ETAPS",
         "excerpt":"Overview The Design Project is a mandatory, team-based graduation component of the Bachelor’s programme. During this project, I collaborated with four other students to design and develop a RESTful web application that simplifies the scheduling process for the European Joint Conferences on Software Theory and Practice (ETAPS), with the main...","categories": [],
         "tags": ["HTML","CSS","React","MongoDB","Python","FastAPI","Figma"],

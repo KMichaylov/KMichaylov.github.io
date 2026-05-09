@@ -154,6 +154,7 @@ include:
   - .htaccess
   - _pages
   - _posts
+  - images
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -296,6 +297,15 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  books:
+    output: true
+    permalink: /:collection/:title/
+
+future: true
+
+header_pages:
+  - books.md
+  - about.md
 
 
 # HTML Compression

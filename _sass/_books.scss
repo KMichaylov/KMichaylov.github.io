@@ -1,0 +1,56 @@
+figure {
+  display: inline-block;
+  text-align: center;
+  margin: 8px; /* adjust as needed */
+}
+
+figure img {
+  vertical-align: bottom;
+}
+
+.reading {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #f89406;
+}
+
+.finished {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #62c462;
+}
+
+.queued {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #9e76b5;
+}
+
+.abandoned {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #ee5f5b;
+}
+
+.interested {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #7691db;
+}
+
+.uncategorized {
+  font-family: monospace;
+  color: #23212d;
+  text-transform: uppercase;
+  background-color: #b0abb3;
+}
+
+/* mouse over link */
+a:hover {
+  color: #23212d;
+}
