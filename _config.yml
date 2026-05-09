@@ -298,8 +298,8 @@ collections:
     output: true
     permalink: /projects/:name/
   books:
-      output: true
-      permalink: /:collection/:title/
+    output: true
+    permalink: /:collection/:title/
 
 future: true
 

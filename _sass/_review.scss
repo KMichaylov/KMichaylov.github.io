@@ -1,84 +1,86 @@
-figure {
-  float: none;
-  width: 250px;
-  display: block;
-  margin-right: auto;
-  margin-left: auto;
-}
+// TODO: Fix this and make sure that this does not overlap with main.scss for the book.scss
 
-figure > img {
-  display: block;
-  margin-right: 0;
-  margin-left: 0;
-  padding: 0;
-}
+// figure {
+//   float: none;
+//   width: 250px;
+//   display: block;
+//   margin-right: auto;
+//   margin-left: auto;
+// }
 
-figure figcaption {
-  display: block;
-  text-align: center;
-}
+// figure > img {
+//   display: block;
+//   margin-right: 0;
+//   margin-left: 0;
+//   padding: 0;
+// }
 
-/* ===============================
-   Responsive styles
-================================ */
-@media screen and (min-width: 600px) {
+// figure figcaption {
+//   display: block;
+//   text-align: center;
+// }
 
-  .empty-review {
-    float: left;
-    padding: 0 20px 0 0;
-  }
+// /* ===============================
+//    Responsive styles
+// ================================ */
+// @media screen and (min-width: 600px) {
 
-  figure {
-    float: right;
-    display: table;
-    border: 0;
-    margin: 2px 0 0 0;
-    padding: 0 0 0 20px;
-  }
+//   .empty-review {
+//     float: left;
+//     padding: 0 20px 0 0;
+//   }
 
-  figure > img {
-    width: 300px;
-    display: block;
-    margin: 0;
-    padding: 10px;
-  }
+//   figure {
+//     float: right;
+//     display: table;
+//     border: 0;
+//     margin: 2px 0 0 0;
+//     padding: 0 0 0 20px;
+//   }
 
-  figure figcaption {
-    display: table-caption; /* FIXED */
-    caption-side: bottom;
-    text-align: center;
-  }
+//   figure > img {
+//     width: 300px;
+//     display: block;
+//     margin: 0;
+//     padding: 10px;
+//   }
 
-  .mobile-break {
-    display: none;
-  }
-}
+//   figure figcaption {
+//     display: table-caption; /* FIXED */
+//     caption-side: bottom;
+//     text-align: center;
+//   }
 
-/* ===============================
-   Blockquote
-================================ */
-blockquote {
-  position: relative;
-  margin: 0; /* FIXED typo */
-  display: block; /* table is unnecessary */
-}
+//   .mobile-break {
+//     display: none;
+//   }
+// }
 
-/* Optional decorative quotes */
-blockquote::before,
-blockquote::after {
-  position: absolute;
-  font-size: 2rem;
-  color: #ccc;
-}
+// /* ===============================
+//    Blockquote
+// ================================ */
+// blockquote {
+//   position: relative;
+//   margin: 0; /* FIXED typo */
+//   display: block; /* table is unnecessary */
+// }
 
-blockquote::before {
-  content: "“";
-  top: 0;
-  left: 0;
-}
+// /* Optional decorative quotes */
+// blockquote::before,
+// blockquote::after {
+//   position: absolute;
+//   font-size: 2rem;
+//   color: #ccc;
+// }
 
-blockquote::after {
-  content: "”";
-  bottom: 0;
-  right: 0;
-}
+// blockquote::before {
+//   content: "“";
+//   top: 0;
+//   left: 0;
+// }
+
+// blockquote::after {
+//   content: "”";
+//   bottom: 0;
+//   right: 0;
+// }

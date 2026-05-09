@@ -10,11 +10,9 @@ main:
     url: /projects/
   - title: "Blog"
     url: /blog/
-  - title: "Shelf"
-    url: /shelf/
+  - title: "Books"
+    url: /books/
   - title: "Resume"
     url: /resume/
   - title: "Quotes"
     url: /quotes/
-  - title: "Bookshelf"
-    url: "/books/"
