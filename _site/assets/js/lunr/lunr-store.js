@@ -1,8 +1,32 @@
 var store = [{
-        "title": "A great book",
+        "title": "Refactoring: Improving the Design of Existing Code",
         "excerpt":" ","categories": [],
         "tags": [],
-        "url": "/books/book-title/",
+        "url": "/books/2024-Refactoring/",
+        "teaser": null
+      },{
+        "title": "Database Internals: A deep-dive into how distributed data systems work",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Database-Internals/",
+        "teaser": null
+      },{
+        "title": "Designing Data-Intensive Applications",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2025-Data-Intesive/",
+        "teaser": null
+      },{
+        "title": "Fundamentals of Software Engineering: From Coder to Engineer",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Fundamentals-SE/",
+        "teaser": null
+      },{
+        "title": "Building Microservices: Designing Fine-Grained Systems",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/books/2026-Microservices/",
         "teaser": null
       },{
         "title": "Conference Support System for ETAPS",
