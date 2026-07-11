@@ -1,0 +1,54 @@
+---
+layout: archive
+---
+
+{{ content }}
+
+{% assign certificates = site.certificates %}
+
+<h2>{{ page.list_title | default: "Certificates" }}</h2>
+
+{% if certificates.size > 0 %}
+
+{% assign date = "" %}
+
+{% for certificate in certificates reversed %}
+
+{% assign currentdate = certificate.date | date: "%Y" %}
+
+{% if currentdate != date %}
+
+{% unless forloop.first %}</div>{% endunless %}
+
+<h1 id="y{{ currentdate }}">{{ currentdate }}</h1>
+
+<div class="certificates">
+
+{% assign date = currentdate %}
+
+{% endif %}
+
+<div class="certificate">
+
+  <a class="certificate-link" href="{{ certificate.certificate_url }}">
+
+    {% if certificate.cover %}
+    <img
+      class="certificate-image"
+      alt="{{ certificate.title }}"
+      src="{{ '/images/certificate-covers/' | append: certificate.cover | relative_url }}">
+    {% endif %}
+
+    <h2 class="certificate-title">
+      {{ certificate.title }}
+    </h2>
+
+  </a>
+
+</div>
+
+{% if forloop.last %}</div>{% endif %}
+
+{% endfor %}
+
+{% endif %}

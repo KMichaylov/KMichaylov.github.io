@@ -29,6 +29,42 @@ var store = [{
         "url": "/books/2026-Microservices/",
         "teaser": null
       },{
+        "title": "Google Cloud Fundamentals Core Infrastructure",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Core-Infrastructure/",
+        "teaser": null
+      },{
+        "title": "Essential Google Cloud Infrastructure: Core Services",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Core-Services/",
+        "teaser": null
+      },{
+        "title": "Backend Engineering with Go",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Backend-Engineering-with-Go/",
+        "teaser": null
+      },{
+        "title": "Elastic Google Cloud Infrastructure: Scaling and Automation",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Elastic-Google-Cloud/",
+        "teaser": null
+      },{
+        "title": "Getting Started with Google Kubernetes Engine",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Getting-Started-with-GKE/",
+        "teaser": null
+      },{
+        "title": "Google AI Essentials",
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/certificates/2025-Google-AI-Essentials/",
+        "teaser": null
+      },{
         "title": "Conference Support System for ETAPS",
         "excerpt":"Overview The Design Project is a mandatory, team-based graduation component of the Bachelor’s programme. During this project, I collaborated with four other students to design and develop a RESTful web application that simplifies the scheduling process for the European Joint Conferences on Software Theory and Practice (ETAPS), with the main...","categories": [],
         "tags": ["HTML","CSS","React","MongoDB","Python","FastAPI","Figma"],

@@ -8,6 +8,8 @@ main:
     url: /education/
   - title: "Projects"
     url: /projects/
+  - title: "Certificates"
+    url: /certificates/
   - title: "Blog"
     url: /blog/
   - title: "Books"

@@ -297,6 +297,9 @@ collections:
   books:
     output: true
     permalink: /:collection/:title/
+  certificates:
+    output: true
+    permalink: /:collection/:title/
 
 future: true
 
