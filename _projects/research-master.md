@@ -4,7 +4,7 @@ title: "Tracing Evolutionary Changes of APIs"
 excerpt: "Research project for obtaining my Master's degree in Computer Science and Engineering."
 teaser: /assets/images/projects/thumbnail-msc-research.png
 tags: [LaTeX, Machine Learning, APIs, NLP]
-article: 
+article: /projects/research-master/
 date: 2026-02-01
 toc: true
 ---
@@ -22,4 +22,4 @@ for changes in APIs and their impact on architectural and functional aspects. Th
 
 ## GitHub
 
-My repository with results can be found on the following link [link](https://github.com/KMichaylov/Master-Thesis-Repository)
+My repository with results can be found on the following [link](https://github.com/KMichaylov/Master-Thesis-Repository)

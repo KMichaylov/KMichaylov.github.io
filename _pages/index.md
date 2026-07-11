@@ -16,7 +16,7 @@ header:
 ## 👋 Hello there, I am Kristiyan
 
 {: .text-justify}
-Tech enthusiast and lifelong learner. Welcome to my personal corner of the internet! Here, you can learn more about me, my interests, and the things I’m passionate about.
+Tech enthusiast and lifelong learner. Welcome to my personal corner on the internet! Here, you can learn more about me, my interests, and the things I’m passionate about.
 
 Here’s what you’ll find on my personal webpage:
 
@@ -30,5 +30,4 @@ I hope you’ll find things on my personal webpage that would bring value to you
 
 ## 📬 Stay in touch
 
-I don't plan to be a LinkedIn guru (maybe not yet😉),  so I will just post occasionally. Only when there’s something worth sharing.  
-You can explore my social links on the [About page](/about/) or on the footer of this page. Take care!
+I don't plan to be a LinkedIn guru, so I will just post occasionally. Only when there’s something worth sharing. You can explore my social links at the [About page](/about/) or at the footer of this page.
